@@ -73,3 +73,59 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Exclude all audio files
+*.wav
+*.mp3
+*.ogg
+*.aiff
+*.aif
+*.flac
+*.m4a
+*.aac
+# Exclude Unity metadata for audio files
+*.wav.meta
+*.mp3.meta
+*.ogg.meta
+*.aiff.meta
+*.aif.meta
+*.flac.meta
+*.m4a.meta
+*.aac.meta
+
+# Exclude CraftPix monster animation folders
+Assets/Animations/monster1/
+Assets/Animations/monster2/
+Assets/Animations/monster3/
+
+# Exclude their Unity folder metadata
+Assets/Animations/monster1.meta
+Assets/Animations/monster2.meta
+Assets/Animations/monster3.meta
+
+# CraftPix monster assets
+Assets/Animations/monster1/
+Assets/Animations/monster2/
+Assets/Animations/monster3/
+
+# CraftPix monster folder metadata
+Assets/Animations/monster1.meta
+Assets/Animations/monster2.meta
+Assets/Animations/monster3.meta
+# CraftPix monster animation assets
+Assets/Animations/monster1/
+Assets/Animations/monster2/
+Assets/Animations/monster3/
+
+# CraftPix monster artwork
+Assets/Art/Enemies/monster1/
+Assets/Art/Enemies/monster2/
+Assets/Art/Enemies/monster3/
+# Exclude CraftPix monster metadata
+Assets/Animations/monster1.meta
+Assets/Animations/monster2.meta
+Assets/Animations/monster3.meta
+
+Assets/Art/Enemies/monster1.meta
+Assets/Art/Enemies/monster2.meta
+Assets/Art/Enemies/monster3.meta
